@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (!cloudBody) {
                 return;
             }
-            cloudBody.style.setProperty("--parallax", `${latestScrollY * depth}px`);
+            cloudBody.style.setProperty("--parallax", `${-latestScrollY * depth}px`);
         });
         ticking = false;
     };
